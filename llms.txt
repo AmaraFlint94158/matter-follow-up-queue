@@ -1,0 +1,19 @@
+# matter-follow-up-queue
+
+> Delay signed-document follow-ups by hours with a typed legal matter intake and queue worker.
+
+## What this repository proves
+
+User outcome: A compact matter-intake and worker pattern for delaying signed-document follow-ups by hours.
+Use case: delayed-legal-follow-up
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: typescript
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `infrai.queue.publish`
+
+Infrai capabilities used: queue.publish, queue.consume, queue.ack, queue.nack, errors.capture
+Runnable entry points: see README.md
+Verification sources: `test/follow_up_policy.test.ts`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
